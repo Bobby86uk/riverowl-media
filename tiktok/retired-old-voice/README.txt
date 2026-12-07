@@ -6,5 +6,4 @@ while Benedict reels are about 87-90 Hz).
 
 Benedict replacements: ../bx-c1-t.mp4 .. ../bx-c8-t.mp4 and ../xmas-quiz-r9-benedict-t.mp4 (odd star quiz).
 
-Still in ../ on purpose: xmas-reel-r7.mp4 (old voice). A Buffer TikTok post (6b0db6a771b2629fee32bbd8,
-7 Dec 18:00 UK) still links to it. Moving it would break that post, so the decision is left to Bobby.
+xmas-reel-r7.mp4 moved here 7 Dec 2026: its Buffer TikTok post (6b0db6a771b2629fee32bbd8) was pulled to draft, removed-from-buffer 7 Dec (Bobby).
